@@ -28,3 +28,6 @@ html{scroll-padding-top:4.25rem}.scroll-mt-20{scroll-margin-top:0}main#content>d
 }
 
 @media (min-width:64rem){#notes .notes-intro{position:sticky;top:4.25rem;align-self:start}}
+
+.ep-hook{padding-bottom:.42em}
+@media (min-width:64rem){.ep-wide{max-width:72rem}#episodes .ep-layout{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);column-gap:2rem;align-items:stretch;max-width:72rem}#episodes .ep-layout>:nth-child(-n+2),#episodes .ep-layout>:nth-child(4),#episodes .ep-layout>:nth-child(5),#episodes .ep-layout>:nth-child(6),#episodes .ep-layout>:nth-child(n+8){grid-column:1 / -1}#episodes .ep-layout>:nth-child(3){grid-column:1;grid-row:3;min-width:0;align-self:start}#episodes .ep-layout>:nth-child(7){grid-column:2;grid-row:3;margin-top:0;min-width:0;height:0;min-height:100%;align-self:stretch;display:flex;flex-direction:column;overflow:hidden}#episodes .ep-layout>:nth-child(7)>h4{flex:0 0 auto}#episodes .ep-layout>:nth-child(7)>ol,#episodes .ep-layout>:nth-child(7)>p{flex:1 1 auto;min-height:0;max-height:none;overflow:auto}}
