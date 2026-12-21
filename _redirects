@@ -1,2 +1,4 @@
 /p/*  https://newsletter.worldsgreatestdoers.com/p/:splat  301
 /notes/:slug/  https://newsletter.worldsgreatestdoers.com/p/:slug  301
+/recommendations  https://newsletter.worldsgreatestdoers.com/recommendations  301
+/recommendations/  https://newsletter.worldsgreatestdoers.com/recommendations  301
